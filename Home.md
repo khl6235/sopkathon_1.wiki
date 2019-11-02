@@ -312,7 +312,7 @@ RESPONSE
     ]
 }`
 
-## 7. [GET]최근 등록된 게시물 조회(/articles/top10)
+## 7. [GET]인기 상위 10 게시물 조회(/articles/top10)
 
 RESPONSE
 
