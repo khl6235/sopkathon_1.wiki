@@ -311,3 +311,60 @@ RESPONSE
         }
     ]
 }`
+
+## 7. [GET]최근 등록된 게시물 조회(/articles/top10)
+
+RESPONSE
+
+`{
+
+    "success": true,
+    "message": "Top 10 게시물 검색 성공",
+    "data": [
+        {
+            "category": "Joker",
+            "articleIdx": "1",
+            "userIdx": "",
+            "likeNum": 632,
+            "photo": "https://static01.nyt.com/images/2019/10/09/arts/joker-anatomy2/joker-anatomy2-videoSixteenByNineJumbo1600.jpg",
+            "title": "I'm the best",
+            "time": 200
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "2",
+            "userIdx": "",
+            "likeNum": 334,
+            "photo": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/06/06/10/jared-leto-joker.jpg",
+            "title": "WTF!!",
+            "time": 670
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "3",
+            "userIdx": "",
+            "likeNum": 210,
+            "photo": "https://i.ytimg.com/vi/votcOf5cYCM/maxresdefault.jpg",
+            "title": "Why so serious?",
+            "time": 550
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "4",
+            "userIdx": "",
+            "likeNum": 152,
+            "photo": "https://movies-b26f.kxcdn.com/wp-content/uploads/2019/10/batmanjokerburtonbanner.jpg",
+            "title": "I love ketchup!",
+            "time": 300
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "5",
+            "userIdx": "",
+            "likeNum": 89,
+            "photo": "https://i.pinimg.com/originals/46/57/4f/46574f036dffa8a296ff0fad7730a8f9.jpg",
+            "title": "Keep your eyes down",
+            "time": 900
+        }
+    ]
+}`
