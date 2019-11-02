@@ -1,3 +1,3 @@
-Welcome to the sopkathon_1 wiki!
+1조 1등
 
 # **Base URL**
