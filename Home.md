@@ -54,6 +54,9 @@ SUCCESS
 # Article
 ## 1. [POST]게시글 작성(/articles/writeArticle)
 
+@Header("Content-Type") content_type:String,
+@Body() body:JsonObject
+
 BODY
 
 `{
@@ -85,6 +88,8 @@ RESPONSE
 }`
 
 ## 2. [GET]실시간 급상승 게시물 조회(/articles/)
+
+@Header("Content-Type") content_type:String
 
 RESPONSE
 
@@ -123,6 +128,8 @@ RESPONSE
 }`
 
 ## 3. [GET]게시글 작성(/articles/time)
+
+@Header("Content-Type") content_type:String
 
 RESPONSE
 
@@ -163,6 +170,9 @@ RESPONSE
 
 ## 4. [GET]특정 카테고리 게시글 조회(/articles/{category})
 
+@Header("Content-Type") content_type: String,
+@Path("category") category: String
+
 RESPONSE
 
 `{
@@ -191,6 +201,8 @@ RESPONSE
 }`
 
 ## 5. [PUT]좋아요 누른 게시물 좋아요+1(/articles/like)
+
+@Part("likeNum") likeNum: RequestBody
 
 BODY
 
@@ -257,6 +269,8 @@ RESPONSE
 
 ## 6. [GET]최근 등록된 게시물 조회(/articles/recent)
 
+@Header("Content-Type") content_type:String
+
 RESPONSE
 
 `{
@@ -313,6 +327,8 @@ RESPONSE
 }`
 
 ## 7. [GET]인기 상위 10 게시물 조회(/articles/top10)
+
+@Header("Content-Type") content_type:String
 
 RESPONSE
 
