@@ -14,6 +14,10 @@ localhost:3000/
 
 ## 1. [GET]전체 카테고리 조회(/categories/)
 
+
+@Header("Content-Type") content_type:String
+
+
 SUCCESS
 
 `{
@@ -38,6 +42,14 @@ SUCCESS
 
 ## 2. [GET]특정 카테고리 조회(/categories/{category})
 
+
+
+@Header("Content-Type") content_type:String,
+
+@Path("category") category: String
+
+
+
 SUCCESS
 
 `{
@@ -54,8 +66,11 @@ SUCCESS
 # Article
 ## 1. [POST]게시글 작성(/articles/writeArticle)
 
+
 @Header("Content-Type") content_type:String,
+
 @Body() body:JsonObject
+
 
 BODY
 
@@ -171,6 +186,7 @@ RESPONSE
 ## 4. [GET]특정 카테고리 게시글 조회(/articles/{category})
 
 @Header("Content-Type") content_type: String,
+
 @Path("category") category: String
 
 RESPONSE
