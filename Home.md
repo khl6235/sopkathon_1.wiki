@@ -63,7 +63,8 @@ BODY
 	"userIdx":"3",
 	"likeNum":9,
 	"photo":"https://www.google.com/imgres?imgurl=https%3A%2F%2Fimages2.minutemediacdn.com%2Fimage%2Fupload%2Fc_crop%2Ch_1079%2Cw_1920%2Cx_0%2Cy_77%2Ff_auto%2Cq_auto%2Cw_1100%2Fv1571769734%2Fshape%2Fmentalfloss%2F604126-warner_bros.-pennywise.jpg&imgrefurl=http%3A%2F%2Fmentalfloss.com%2Farticle%2F604126%2Ffavorite-horror-movie-villains-by-state&docid=S2hPT6jp_opTRM&tbnid=cilcFG62FV5U1M%3A&vet=10ahUKEwiF6p6PnczlAhWxyosBHe4RBBYQMwhIKAIwAg..i&w=1100&h=618&client=safari&bih=741&biw=1324&q=horror&ved=0ahUKEwiF6p6PnczlAhWxyosBHe4RBBYQMwhIKAIwAg&iact=mrc&uact=8",
-	"title":"look at me!"
+	"title":"look at me!",
+        "time": 550
 }`
 
 RESPONSE
@@ -78,11 +79,12 @@ RESPONSE
         "userIdx": "3",
         "likeNum": 9,
         "photo": "https://www.google.com/imgres?imgurl=https%3A%2F%2Fimages2.minutemediacdn.com%2Fimage%2Fupload%2Fc_crop%2Ch_1079%2Cw_1920%2Cx_0%2Cy_77%2Ff_auto%2Cq_auto%2Cw_1100%2Fv1571769734%2Fshape%2Fmentalfloss%2F604126-warner_bros.-pennywise.jpg&imgrefurl=http%3A%2F%2Fmentalfloss.com%2Farticle%2F604126%2Ffavorite-horror-movie-villains-by-state&docid=S2hPT6jp_opTRM&tbnid=cilcFG62FV5U1M%3A&vet=10ahUKEwiF6p6PnczlAhWxyosBHe4RBBYQMwhIKAIwAg..i&w=1100&h=618&client=safari&bih=741&biw=1324&q=horror&ved=0ahUKEwiF6p6PnczlAhWxyosBHe4RBBYQMwhIKAIwAg&iact=mrc&uact=8",
-        "title": "look at me!"
+        "title": "look at me!",
+        "time": 550
     }
 }`
 
-## 2. [GET]게시글 작성(/articles/)
+## 2. [GET]실시간 급상승 게시물 조회(/articles/)
 
 RESPONSE
 
@@ -97,7 +99,8 @@ RESPONSE
             "userIdx": "10",
             "likeNum": "4",
             "photo": "https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwia29yyjczlAhWT7WEKHSH1C2kQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.digitalspy.com%2Fmovies%2Fa29384592%2Fjoker-batman-twist-related-explained%2F&psig=AOvVaw2pMiQY2lQdooaBbZTfEV1n&ust=1572803939205593",
-            "title": "good"
+            "title": "good",
+            "time": 270
         },
         {
             "category": "horror",
@@ -113,7 +116,140 @@ RESPONSE
             "userIdx": "3",
             "likeNum": 9,
             "photo": "https://www.google.com/imgres?imgurl=https%3A%2F%2Fimages2.minutemediacdn.com%2Fimage%2Fupload%2Fc_crop%2Ch_1079%2Cw_1920%2Cx_0%2Cy_77%2Ff_auto%2Cq_auto%2Cw_1100%2Fv1571769734%2Fshape%2Fmentalfloss%2F604126-warner_bros.-pennywise.jpg&imgrefurl=http%3A%2F%2Fmentalfloss.com%2Farticle%2F604126%2Ffavorite-horror-movie-villains-by-state&docid=S2hPT6jp_opTRM&tbnid=cilcFG62FV5U1M%3A&vet=10ahUKEwiF6p6PnczlAhWxyosBHe4RBBYQMwhIKAIwAg..i&w=1100&h=618&client=safari&bih=741&biw=1324&q=horror&ved=0ahUKEwiF6p6PnczlAhWxyosBHe4RBBYQMwhIKAIwAg&iact=mrc&uact=8",
-            "title": "look at me!"
+            "title": "look at me!",
+            "time": 800
+        }
+    ]
+}`
+
+## 3. [GET]게시글 작성(/articles/time)
+
+RESPONSE
+
+`{
+
+    "success": true,
+    "message": "실시간 급상승 게시물 검색 성공",
+    "data": [
+        {
+            "category": "Joker",
+            "articleIdx": "3",
+            "userIdx": "",
+            "likeNum": "145",
+            "photo": "https://i.ytimg.com/vi/votcOf5cYCM/maxresdefault.jpg",
+            "title": "Why so serious?",
+            "time": 550
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "5",
+            "userIdx": "",
+            "likeNum": "95",
+            "photo": "https://i.pinimg.com/originals/46/57/4f/46574f036dffa8a296ff0fad7730a8f9.jpg",
+            "title": "Keep your eyes down",
+            "time": 900
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "2",
+            "userIdx": "",
+            "likeNum": "15",
+            "photo": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/06/06/10/jared-leto-joker.jpg",
+            "title": "WTF!!",
+            "time": 670
+        }
+    ]
+}`
+
+## 4. [GET]특정 카테고리 게시글 조회(/articles/{category})
+
+RESPONSE
+
+`{
+
+    "success": true,
+    "data": [
+        {
+            "category": "Joker",
+            "articleIdx": "1",
+            "userIdx": "",
+            "likeNum": "178",
+            "photo": "https://i2.wp.com/metro.co.uk/wp-content/uploads/2019/10/PRI_90103786.jpg?quality=90&strip=all&zoom=1&resize=644%2C362&ssl=1",
+            "title": "I'm the best",
+            "time": 200
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "2",
+            "userIdx": "",
+            "likeNum": "15",
+            "photo": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/06/06/10/jared-leto-joker.jpg",
+            "title": "WTF!!",
+            "time": 670
+        }
+    ]
+}`
+
+## 5. [PUT]좋아요 누른 게시물 좋아요+1(/articles/like)
+
+BODY
+
+`{
+
+	"articleIdx":"3"
+}`
+
+
+RESPONSE
+
+`{
+    "success": true,
+    "message": "게시글 수정 성공",
+    "data": [
+        {
+            "category": "Joker",
+            "articleIdx": "1",
+            "userIdx": "",
+            "likeNum": "178",
+            "photo": "https://i2.wp.com/metro.co.uk/wp-content/uploads/2019/10/PRI_90103786.jpg?quality=90&strip=all&zoom=1&resize=644%2C362&ssl=1",
+            "title": "I'm the best",
+            "time": 200
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "2",
+            "userIdx": "",
+            "likeNum": "15",
+            "photo": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/06/06/10/jared-leto-joker.jpg",
+            "title": "WTF!!",
+            "time": 670
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "3",
+            "userIdx": "",
+            "likeNum": "145",
+            "photo": "https://i.ytimg.com/vi/votcOf5cYCM/maxresdefault.jpg",
+            "title": "Why so serious?",
+            "time": 550
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "4",
+            "userIdx": "",
+            "likeNum": "1201",
+            "photo": "https://movies-b26f.kxcdn.com/wp-content/uploads/2019/10/batmanjokerburtonbanner.jpg",
+            "title": "I love ketchup!",
+            "time": 300
+        },
+        {
+            "category": "Joker",
+            "articleIdx": "5",
+            "userIdx": "",
+            "likeNum": "95",
+            "photo": "https://i.pinimg.com/originals/46/57/4f/46574f036dffa8a296ff0fad7730a8f9.jpg",
+            "title": "Keep your eyes down",
+            "time": 900
         }
     ]
 }`
