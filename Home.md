@@ -260,6 +260,7 @@ RESPONSE
 RESPONSE
 
 `{
+
     "success": true,
     "message": "최신순 게시물 검색 성공",
     "data": [
